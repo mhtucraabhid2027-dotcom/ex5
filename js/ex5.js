@@ -11,6 +11,7 @@ $(document).ready(function(){
 		$("nav").slideToggle();
 	});
 
+  
 //menu rwd
 	$(window).on('load resize',function(){
 		var a_w = document.body.clientWidth;
