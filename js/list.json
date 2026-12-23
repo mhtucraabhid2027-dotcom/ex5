@@ -1,64 +1,64 @@
 [
 	{
-		"image":"images/s1.jpg",
-		"title":"海景",
+		"image":"images/c1.jpeg",
+		"title":"撒撒",
 		"material":"照片",
 		"size":"20 x 30 cm",
 		"year":"2023",
-		"type":"sea"
+		"type":"撒撒"
 	},
 
 	{
-		"image":"images/s2.jpg",
-		"title":"海景",
+		"image":"images/c2.jpeg",
+		"title":"撒撒",
 		"material":"照片",
 		"size":"20 x 30 cm",
 		"year":"2023",
-		"type":"sea"
+		"type":"撒撒"
 	},
 
 	{
-		"image":"images/s3.jpg",
-		"title":"海景",
+		"image":"images/c3.jpeg",
+		"title":"撒撒",
 		"material":"照片",
 		"size":"20 x 30 cm",
 		"year":"2026",
-		"type":"sea"
+		"type":"撒撒"
 	},
 
     {
-		"image":"images/b1.jpg",
-		"title":"瓢蟲",
+		"image":"images/a1.jpeg",
+		"title":"摩摩",
 		"material":"照片",
 		"size":"20 x 30 cm",
 		"year":"2024",
-		"type":"insect"
+		"type":"摩摩"
 	},
 
     {
-		"image":"images/b2.jpg",
-		"title":"蝸牛",
+		"image":"images/a2.jpeg",
+		"title":"摩摩",
 		"material":"照片",
 		"size":"20 x 30 cm",
 		"year":"2024",
-		"type":"insect"
+		"type":"摩摩"
 	},
 
     {
-		"image":"images/f1.jpg",
-		"title":"花朵",
+		"image":"images/d1.jpeg",
+		"title":"耶耶",
 		"material":"照片",
 		"s":"20 x 30 cm",
 		"year":"2025",
-		"type":"flower"
+		"type":"耶耶"
 	},
     
     {
-		"image":"images/f2.jpg",
-		"title":"橡果實",
+		"image":"images/d2.jpeg",
+		"title":"耶耶",
 		"material":"照片",
 		"size":"20 x 30 cm",
 		"year":"2026",
-		"type":"flower"
+		"type":"耶耶"
 	}
 ]
